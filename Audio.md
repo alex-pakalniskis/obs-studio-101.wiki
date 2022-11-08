@@ -27,19 +27,36 @@
 * Click Settings button (if not already in Settings)
 * Navigate to Audio pane
 * Disable all sources in the Global Audio Devices section
-![image](https://user-images.githubusercontent.com/43630382/200681008-1f5e07df-d965-4eb0-882e-eb6a56e0855f.png)
 * Press Apply or OK
+![image](https://user-images.githubusercontent.com/43630382/200681008-1f5e07df-d965-4eb0-882e-eb6a56e0855f.png)
+
 
 
 ### Add input audio source to Sources section
 * Click "+" symbol at bottom of Sources section
 * Select "Audio Input Capture (PulseAudio)
+* Select your USB-Audio interface from the Device drop-down
+* Click OK
+![image](https://user-images.githubusercontent.com/43630382/200685432-1e4f5ad6-307a-46ba-8e30-dd6f0c9ff75e.png)
+
 
 ### Add output audio source to Sources section
 * Click "+" symbol at bottom of Sources section
 * Select "Audio Output Capture (PulseAudio)
+* Select your USB-Audio interface from the Device drop-down
+* Click OK
+![image](https://user-images.githubusercontent.com/43630382/200685548-0968fe1d-0fa7-4b7c-a15d-186af6ae87fd.png)
+
 
 ### (Optional) Group audio sources in the Sources section of main view
+* Select your Audio Input Capture device by clicking it in the Sources section with your cursor
+* While pressing down the shift key, select your Audio Output Capture device by clicking it in the Sources section with your cursor
+* Right-click or CNTRL/CMD+Click the highlighted sources then select Add > Group to group the sources
+* Name the group as desired, I usually pick something like "Audio Group"
+
 ![image](https://user-images.githubusercontent.com/43630382/200680312-a8ebcc04-133b-4d76-80c6-557718950376.png)
 
 ## Filters
+### Audio Input Capture (PulseAudio)
+
+### Audio Output Capture (PulseAudio)
