@@ -91,3 +91,8 @@
 * Try to balance audio levels between Input and Output sources (will need to play around with levels)
 * Generally speaking, your inputs should be in the green/orange zone. If a source is consistently in red (clipping), then reduce the Audio Mixer level for that source until it's back in the green-orange sweet spot. 
 * Use your USB Audio interface to control mic audio level (I generally set Input Audio Source level to -0.3 dB)
+
+### Convert Input Audio Capture source to Mono
+* Click "three vertical dots" symbol next to Input Audio Capture source in Audio Mixer section
+* Select Advanced Audio Properties
+* Click the Mono checkbox in the Input Audio Capture row then close the window
