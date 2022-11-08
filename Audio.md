@@ -73,3 +73,16 @@
 ![image](https://user-images.githubusercontent.com/43630382/200687473-12f5c39b-bf81-471b-b92a-77648e4dd18b.png)
 
 ### Audio Output Capture (PulseAudio)
+* Select your Audio Input Capture source in the Sources section
+* Click the "Filters" button
+* Click the "+" symbol and select Noise Suppression 
+    * I use "RNNoise (good quality, more CPU usage)" method
+* Click the "+" symbol and select Limiter
+    * Leave defaults
+* Click the "+" symbol and select Compressor
+    * Leave defaults
+    * You can optionally set your Audio Input Capture source as "Sidechain/Ducking Source" to reduce Output source level when Input source is "speaking", especially useful in scenarios where a presenter is live-coding over backing music.  
+
+![image](https://user-images.githubusercontent.com/43630382/200688816-bd86ff57-2c71-43ec-92a9-de339f70ea53.png)
+
+## Audio Mixer settings
