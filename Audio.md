@@ -3,6 +3,8 @@
 * Close your window(s) and door(s)
 * Turn off your air conditioners, noisy fans, or other white noise that will pick up on OBS
 * You can acoustically treat your space, but this is probably overkill for the vast majority of use cases
+* Try not to be too far away from your mic. 
+* A pop filter can help reduce plosive noise for listeners (puh, fuh, vuh, buh)
 
 ## Miscellaneous equipment to capture clear audio
 * Pop filter
@@ -86,3 +88,6 @@
 ![image](https://user-images.githubusercontent.com/43630382/200688816-bd86ff57-2c71-43ec-92a9-de339f70ea53.png)
 
 ## Audio Mixer settings
+* Try to balance audio levels between Input and Output sources (will need to play around with levels)
+* Generally speaking, your inputs should be in the green/orange zone. If a source is consistently in red (clipping), then reduce the Audio Mixer level for that source until it's back in the green-orange sweet spot. 
+* Use your USB Audio interface to control mic audio level (I generally set Input Audio Source level to -0.3 dB)
