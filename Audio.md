@@ -28,6 +28,7 @@
 * Navigate to Audio pane
 * Disable all sources in the Global Audio Devices section
 * Press Apply or OK
+
 ![image](https://user-images.githubusercontent.com/43630382/200681008-1f5e07df-d965-4eb0-882e-eb6a56e0855f.png)
 
 
@@ -37,6 +38,7 @@
 * Select "Audio Input Capture (PulseAudio)
 * Select your USB-Audio interface from the Device drop-down
 * Click OK
+
 ![image](https://user-images.githubusercontent.com/43630382/200685432-1e4f5ad6-307a-46ba-8e30-dd6f0c9ff75e.png)
 
 
@@ -45,6 +47,7 @@
 * Select "Audio Output Capture (PulseAudio)
 * Select your USB-Audio interface from the Device drop-down
 * Click OK
+
 ![image](https://user-images.githubusercontent.com/43630382/200685548-0968fe1d-0fa7-4b7c-a15d-186af6ae87fd.png)
 
 
@@ -58,5 +61,15 @@
 
 ## Filters
 ### Audio Input Capture (PulseAudio)
+* Select your Audio Input Capture source in the Sources section
+* Click the "Filters" button
+* Click the "+" symbol and select Noise Suppression 
+    * I use "RNNoise (good quality, more CPU usage)" method
+* Click the "+" symbol and select Limiter
+    * Leave defaults
+* Click the "+" symbol and select Compressor
+    * Leave defaults
+
+![image](https://user-images.githubusercontent.com/43630382/200687473-12f5c39b-bf81-471b-b92a-77648e4dd18b.png)
 
 ### Audio Output Capture (PulseAudio)
